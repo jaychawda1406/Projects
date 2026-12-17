@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tabs UI</title>
+    <link rel="stylesheet" href="tabs.css" />
+
+</head>
+
+<body>
+    <div class="tabs-card">
+        <nav class="tabs-nav">
+            <button class="tab-btn active">
+                First Tab
+            </button>
+            <button class="tab-btn">
+                Second Tab
+            </button>
+            <button class="tab-btn">
+                Third Tab
+            </button>
+            <button class="tab-btn">
+                Fourth Tab
+            </button>
+        </nav>
+
+        <p class="description">
+            Clicking each tab should hide the content of the other tab and show the
+            content of clicked tab. By default, enable the first tab.
+        </p>
+
+        <div class="tab-content active" id="tab-1">
+            First Tab content to be displayed here.
+        </div>
+        <div class="tab-content" id="tab-2">
+            Second Tab content to be displayed here.
+        </div>
+        <div class="tab-content" id="tab-3">
+            Third Tab content to be displayed here.
+        </div>
+        <div class="tab-content" id="tab-4">
+            Fourth Tab content to be displayed here.
+        </div>
+
+        <p class="footer-note">
+            Add some dummy content or just add a simple text showing the tab
+        </p>
+    </div>
+    <script src="./tabs.js"></script>
+</body>
+
+</html>
